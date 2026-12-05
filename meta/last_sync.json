@@ -1,10 +1,10 @@
 {
   "status": "ok",
-  "started_at": "2026-12-05T10:00:02.760Z",
-  "finished_at": "2026-12-05T10:06:37.850Z",
+  "started_at": "2026-12-05T22:00:02.200Z",
+  "finished_at": "2026-12-05T22:02:24.672Z",
   "plugins_count": 1105,
-  "candidates": 1285,
-  "rejected_count": 128,
+  "candidates": 1287,
+  "rejected_count": 130,
   "rules_version": 6,
   "category_counts": {
     "beautify": 83,
@@ -19,7 +19,7 @@
     "annotation": 83,
     "sync": 125,
     "cloud": 24,
-    "ime": 17,
+    "ime": 16,
     "remote": 14,
     "comic": 54,
     "audio": 11,
@@ -29,7 +29,7 @@
     "calendar": 17,
     "file": 31,
     "network": 64,
-    "other": 457,
+    "other": 458,
     "安全": 1,
     "导出": 1,
     "定时": 2,
@@ -58,5 +58,5 @@
     "ocr": 1
   },
   "message": "Synced 1105 verified plugins (rules v6)",
-  "content_sha256": "bf0c17d59240917c1d97f2c8e4c04f2d63187330f95894161198cc925864955d"
+  "content_sha256": "9bee92460c3a4b2479e3b4aa079b99007b3cd54131c050bddc4c9d1f36bb159b"
 }
