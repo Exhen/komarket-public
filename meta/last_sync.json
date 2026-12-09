@@ -1,14 +1,14 @@
 {
   "status": "ok",
-  "started_at": "2026-12-08T22:00:01.621Z",
-  "finished_at": "2026-12-08T22:06:26.206Z",
-  "plugins_count": 1116,
-  "candidates": 1302,
+  "started_at": "2026-12-09T10:00:02.839Z",
+  "finished_at": "2026-12-09T10:03:19.687Z",
+  "plugins_count": 1118,
+  "candidates": 1304,
   "rejected_count": 132,
   "rules_version": 6,
   "category_counts": {
-    "beautify": 83,
-    "typography": 27,
+    "beautify": 85,
+    "typography": 26,
     "image": 63,
     "rss": 14,
     "download": 62,
@@ -25,11 +25,11 @@
     "audio": 11,
     "screensaver": 34,
     "gesture": 40,
-    "statistics": 46,
+    "statistics": 47,
     "calendar": 17,
     "file": 32,
     "network": 64,
-    "other": 460,
+    "other": 461,
     "安全": 1,
     "导出": 1,
     "定时": 2,
@@ -57,6 +57,6 @@
     "自动化": 1,
     "ocr": 1
   },
-  "message": "Synced 1116 verified plugins (rules v6)",
-  "content_sha256": "1789427333a1c3d6464327d9ef81a5d56b652db72bcd6900e2a1512eadf9e05a"
+  "message": "Synced 1118 verified plugins (rules v6)",
+  "content_sha256": "89937bb25c7089e13dc747cf562dc176dda802e175678f8dc7d5881018e50037"
 }
