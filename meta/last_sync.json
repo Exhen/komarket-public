@@ -1,9 +1,9 @@
 {
   "status": "ok",
-  "started_at": "2026-12-11T10:00:02.308Z",
-  "finished_at": "2026-12-11T10:02:37.840Z",
+  "started_at": "2026-12-11T22:00:02.049Z",
+  "finished_at": "2026-12-11T22:06:45.145Z",
   "plugins_count": 1130,
-  "candidates": 1317,
+  "candidates": 1318,
   "rejected_count": 136,
   "rules_version": 6,
   "category_counts": {
@@ -57,5 +57,5 @@
     "ocr": 1
   },
   "message": "Synced 1130 verified plugins (rules v6)",
-  "content_sha256": "619712b9779aba54ad3a7cf60acd362e425ee928ca8708d6f1b299039856018b"
+  "content_sha256": "6a9d37634996a80190a62aeaf74fd49c23fca604e377e85c1b75223e4efbbf81"
 }
