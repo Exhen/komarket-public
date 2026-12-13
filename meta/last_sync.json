@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "started_at": "2026-12-12T22:00:01.971Z",
-  "finished_at": "2026-12-12T22:02:57.787Z",
-  "plugins_count": 1131,
+  "started_at": "2026-12-13T10:00:01.959Z",
+  "finished_at": "2026-12-13T10:02:19.766Z",
+  "plugins_count": 1130,
   "candidates": 1320,
   "rejected_count": 137,
   "rules_version": 6,
@@ -17,7 +17,7 @@
     "dictionary": 28,
     "translate": 18,
     "annotation": 82,
-    "sync": 125,
+    "sync": 124,
     "cloud": 23,
     "ime": 15,
     "remote": 14,
@@ -56,6 +56,6 @@
     "自动化": 1,
     "ocr": 1
   },
-  "message": "Synced 1131 verified plugins (rules v6)",
-  "content_sha256": "484bfe4ee23e250b58e2255ed8dbf30e65df19ea476342e26cb77985dcd5ec3a"
+  "message": "Synced 1130 verified plugins (rules v6)",
+  "content_sha256": "c9a42e144b88f76a4db892a11597b624f273dba547460f11a46b8137383b54ca"
 }
