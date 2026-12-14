@@ -219,27 +219,6 @@
       }
     },
     {
-      "id": "练习",
-      "name": {
-        "en": "Practice",
-        "zh": "练习"
-      }
-    },
-    {
-      "id": "逻辑",
-      "name": {
-        "en": "Logic",
-        "zh": "逻辑"
-      }
-    },
-    {
-      "id": "逻辑推理",
-      "name": {
-        "en": "Logic puzzles",
-        "zh": "逻辑推理"
-      }
-    },
-    {
       "id": "配置",
       "name": {
         "en": "Configuration",
@@ -268,13 +247,6 @@
       }
     },
     {
-      "id": "数字",
-      "name": {
-        "en": "Numbers",
-        "zh": "数字"
-      }
-    },
-    {
       "id": "通知",
       "name": {
         "en": "Notifications",
@@ -286,13 +258,6 @@
       "name": {
         "en": "Learning",
         "zh": "学习"
-      }
-    },
-    {
-      "id": "益智",
-      "name": {
-        "en": "Puzzle",
-        "zh": "益智"
       }
     },
     {
