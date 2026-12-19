@@ -1,24 +1,24 @@
 {
   "status": "ok",
-  "started_at": "2026-12-18T22:00:02.386Z",
-  "finished_at": "2026-12-18T22:06:14.028Z",
-  "plugins_count": 1163,
-  "candidates": 1355,
+  "started_at": "2026-12-19T10:00:02.698Z",
+  "finished_at": "2026-12-19T10:06:18.171Z",
+  "plugins_count": 1164,
+  "candidates": 1356,
   "rejected_count": 140,
   "rules_version": 6,
   "category_counts": {
     "beautify": 90,
     "typography": 28,
-    "image": 68,
+    "image": 69,
     "rss": 16,
     "download": 63,
-    "bookstore": 103,
+    "bookstore": 104,
     "llm": 55,
     "dictionary": 30,
     "translate": 18,
     "annotation": 85,
-    "sync": 127,
-    "cloud": 23,
+    "sync": 128,
+    "cloud": 24,
     "ime": 16,
     "remote": 14,
     "comic": 60,
@@ -51,6 +51,6 @@
     "自动化": 1,
     "ocr": 1
   },
-  "message": "Synced 1163 verified plugins (rules v6)",
-  "content_sha256": "af9cff725e1ddecff659f602c01f8a73d081ac71b4e6e164bc4015c4d398ae45"
+  "message": "Synced 1164 verified plugins (rules v6)",
+  "content_sha256": "fe9a949a2a6a20bf594a1f327be83a3d0d9249bbadffa8d328eed7db89e263ff"
 }
